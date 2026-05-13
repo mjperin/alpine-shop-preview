@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build / scratch
+temporary screenshots/
+
+# Editor / OS
+*.save
+*.save.1
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*

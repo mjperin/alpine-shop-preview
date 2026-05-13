@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Services — Alpine Shop · Bootfitting, Ski Tuning, Bike Service</title>
+<meta name="description" content="Alpine Shop's service bench in Sandpoint, Idaho — bootfitting with 100+ years of combined experience, ski tuning, bike Sport Tunes and Shop Service, plus light watersports work. Drop it off, we'll get you dialed." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          charcoal: '#1A1D1B',
+          cream:    '#F2EDE4',
+          forest:   '#2D3F2E',
+          ember:    '#B8472C',
+          bark:     '#5A4632',
+          stone:    '#8A8A82',
+          mist:     '#DDD8CE',
+          ink:      '#0E0F0E',
+        },
+        fontFamily: {
+          display: ['Fraunces', 'Georgia', 'serif'],
+          sans:    ['Inter', 'system-ui', 'sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-feature-settings: "ss01"; -webkit-font-smoothing: antialiased; }
+  ::selection { background: #B8472C; color: #F2EDE4; }
+
+  .font-display { font-optical-sizing: auto; }
+
+  .shadow-soft  { box-shadow: 0 1px 2px rgba(26,29,27,0.04), 0 8px 24px rgba(26,29,27,0.08); }
+  .shadow-float { box-shadow: 0 2px 4px rgba(26,29,27,0.06), 0 18px 48px rgba(26,29,27,0.16); }
+  .shadow-lift  { box-shadow: 0 1px 2px rgba(26,29,27,0.05), 0 12px 32px rgba(26,29,27,0.12); }
+
+  .grain { position: relative; }
+  .grain::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    opacity: 0.07; mix-blend-mode: overlay;
+  }
+
+  #nav { transition: background-color .35s cubic-bezier(.4,0,.2,1), box-shadow .35s cubic-bezier(.4,0,.2,1), border-color .35s cubic-bezier(.4,0,.2,1); }
+  #nav.nav--solid { background-color: rgba(26,29,27,.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom-color: rgba(242,237,228,.10); box-shadow: 0 8px 30px rgba(0,0,0,.22); }
+
+  @keyframes riseIn { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+  .rise { opacity: 0; animation: riseIn .9s cubic-bezier(.34,1.56,.64,1) forwards; }
+  .rise-1 { animation-delay: .12s; } .rise-2 { animation-delay: .26s; }
+  .rise-3 { animation-delay: .40s; } .rise-4 { animation-delay: .54s; }
+
+  [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .8s cubic-bezier(.4,0,.2,1), transform .8s cubic-bezier(.4,0,.2,1); }
+  [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+  [data-reveal][data-delay="1"] { transition-delay: .07s; }
+  [data-reveal][data-delay="2"] { transition-delay: .14s; }
+  [data-reveal][data-delay="3"] { transition-delay: .21s; }
+  [data-reveal][data-delay="4"] { transition-delay: .28s; }
+
+  .anchor { scroll-margin-top: 116px; }
+
+  /* Buttons */
+  .btn { display:inline-flex; align-items:center; gap:.55rem; font-weight:600; font-size:.95rem; letter-spacing:.005em; border-radius:9999px; padding:.85rem 1.7rem; transition: transform .25s cubic-bezier(.34,1.56,.64,1), background-color .3s cubic-bezier(.4,0,.2,1), color .3s, border-color .3s, box-shadow .3s; }
+  .btn:active { transform: translateY(0) scale(.985); }
+  .btn-ember { background:#B8472C; color:#F2EDE4; box-shadow: 0 2px 6px rgba(184,71,44,.28), 0 10px 28px rgba(184,71,44,.18); }
+  .btn-ember:hover { background:#5A4632; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(90,70,50,.3), 0 16px 38px rgba(90,70,50,.22); }
+  .btn-outline-cream { border:1px solid rgba(242,237,228,.55); color:#F2EDE4; }
+  .btn-outline-cream:hover { border-color:#F2EDE4; background:rgba(242,237,228,.08); transform: translateY(-2px); }
+  .btn-ink { background:#0E0F0E; color:#F2EDE4; }
+  .btn-ink:hover { background:#2D3F2E; transform: translateY(-2px); }
+  .btn-outline-ink { border:1px solid rgba(14,15,14,.35); color:#0E0F0E; }
+  .btn-outline-ink:hover { border-color:#0E0F0E; background:rgba(14,15,14,.04); transform: translateY(-2px); }
+
+  a, button { outline: none; }
+  a:focus-visible, button:focus-visible, .btn:focus-visible { outline: 2px solid #B8472C; outline-offset: 3px; border-radius: 6px; }
+
+  .link-quiet { color:#0E0F0E; border-bottom:1px solid rgba(14,15,14,.25); padding-bottom:1px; transition: color .25s, border-color .25s; }
+  .link-quiet:hover { color:#B8472C; border-color:#B8472C; }
+
+  /* Category quick-nav pills */
+  .pill { display:inline-flex; align-items:center; gap:.45rem; font-size:13px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; padding:.6rem 1.05rem; border-radius:9999px; border:1px solid rgba(14,15,14,.18); color:#0E0F0E; transition: background-color .25s, border-color .25s, color .25s, transform .25s cubic-bezier(.34,1.56,.64,1); }
+  .pill:hover { background:#1A1D1B; border-color:#1A1D1B; color:#F2EDE4; transform: translateY(-2px); }
+
+  /* Service line-item row */
+  .svc-row { display: grid; grid-template-columns: 1fr; gap: .5rem 1rem; padding: 1.5rem 0; border-top: 1px solid #DDD8CE; transition: background-color .3s ease; }
+  @media (min-width: 768px) { .svc-row { grid-template-columns: minmax(0,1fr) auto; align-items: start; padding: 1.75rem 0; } }
+  .svc-row:hover { background-color: rgba(14,15,14,.015); }
+  .svc-row:last-child { border-bottom: 1px solid #DDD8CE; }
+
+  /* Number badge */
+  .num-badge { font-family: Fraunces, Georgia, serif; font-weight: 700; font-feature-settings: "lnum"; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rise, [data-reveal] { animation: none !important; opacity: 1 !important; transform: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+
+<body class="bg-cream text-ink font-sans antialiased">
+
+<!-- ===== Disclaimer bar (not dismissable) ===== -->
+<div class="bg-charcoal text-cream/85 text-[13px] leading-snug tracking-[0.01em] text-center px-4 py-2.5">
+  <span class="font-medium text-cream">Unofficial Preview</span> — Built by Michael Perin as a demonstration. Not affiliated with or endorsed by Alpine Shop.
+</div>
+
+<!-- ===== Nav ===== -->
+<nav id="nav" class="sticky top-0 z-50 border-b border-transparent bg-charcoal">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="h-[72px] flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0 group">
+        <svg viewBox="0 0 28 28" class="w-7 h-7 text-cream" fill="none" aria-hidden="true">
+          <path d="M14 3 L25 24 L3 24 Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M9.4 24 L14 14.5 L18.6 24 Z" fill="currentColor"/>
+        </svg>
+        <span class="font-display font-semibold text-cream text-lg tracking-[-0.01em] leading-none">Alpine Shop</span>
+      </a>
+
+      <div class="hidden lg:flex items-center gap-7 text-[14.5px] font-medium text-cream/80">
+        <a href="index.html" class="hover:text-cream transition-colors">Home</a>
+        <a href="shop.html" class="hover:text-cream transition-colors">Shop</a>
+        <a href="services.html" class="text-cream transition-colors" aria-current="page">Services</a>
+        <a href="rentals.html" class="hover:text-cream transition-colors">Rentals</a>
+        <a href="about.html" class="hover:text-cream transition-colors">About</a>
+        <a href="contact.html" class="hover:text-cream transition-colors">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+12082635157" class="hidden sm:inline-flex items-center gap-2 text-[13.5px] font-semibold tracking-[0.02em] text-cream/85 hover:text-cream transition-colors">
+          <svg viewBox="0 0 20 20" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M2 4.5C2 3.7 2.7 3 3.5 3H6c.6 0 1.1.4 1.3 1l1 3c.1.5 0 1-.4 1.3L6.6 11a12 12 0 0 0 5 5l1.7-2.3c.3-.4.8-.5 1.3-.4l3 1c.6.2 1 .7 1 1.3v2.5c0 .8-.7 1.5-1.5 1.5C8.6 21 2 14.4 2 4.5Z"/></svg>
+          208-263-5157
+        </a>
+        <a href="contact.html" class="hidden md:inline-flex btn btn-outline-cream !py-2.5 !px-5 !text-[13.5px]">Visit Us</a>
+        <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center w-10 h-10 -mr-2 text-cream" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="lg:hidden hidden bg-charcoal/97 backdrop-blur-md border-t border-cream/10">
+    <div class="px-6 py-5 flex flex-col gap-1 text-cream">
+      <a href="index.html" class="py-2.5 text-lg font-display">Home</a>
+      <a href="shop.html" class="py-2.5 text-lg font-display">Shop</a>
+      <a href="services.html" class="py-2.5 text-lg font-display text-ember">Services</a>
+      <a href="rentals.html" class="py-2.5 text-lg font-display">Rentals</a>
+      <a href="about.html" class="py-2.5 text-lg font-display">About</a>
+      <a href="contact.html" class="py-2.5 text-lg font-display">Contact</a>
+      <a href="tel:+12082635157" class="mt-3 btn btn-ember justify-center">Call the shop — 208-263-5157</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== SERVICES HERO ===== -->
+<section class="relative overflow-hidden grain bg-charcoal">
+  <img src="brand_assets/photos/service-shop.jpg" alt="Inside Alpine Shop's service bench — tools, stands, and tunes in progress" class="absolute inset-0 w-full h-full object-cover object-center" />
+  <div class="absolute inset-0 bg-charcoal/60"></div>
+  <div class="absolute inset-0 bg-gradient-to-t from-charcoal/95 via-charcoal/45 to-charcoal/65"></div>
+  <div class="absolute inset-0" style="background:radial-gradient(110% 75% at 82% 8%, rgba(184,71,44,.14), transparent 55%), radial-gradient(85% 70% at 6% 95%, rgba(45,63,46,.42), transparent 60%);"></div>
+
+  <div class="relative z-[2] max-w-7xl mx-auto px-5 sm:px-8 pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
+    <p class="rise rise-1 text-[12px] sm:text-[13px] font-semibold tracking-[0.22em] uppercase text-cream/70 mb-5 flex items-center gap-3">
+      <span class="inline-block w-8 h-px bg-cream/45"></span>
+      The service bench · Sandpoint, Idaho
+    </p>
+    <h1 class="rise rise-2 font-display font-semibold text-cream tracking-[-0.03em] leading-[1.04] text-[40px] sm:text-[58px] lg:text-[78px] max-w-[18ch]">
+      Drop it off. We'll get you dialed.
+    </h1>
+    <p class="rise rise-3 mt-6 text-cream/85 text-[16.5px] sm:text-[19px] leading-[1.65] max-w-[58ch]">
+      Bootfitting, ski tunes, bike Sport Tunes, e-bike updates, suspension service — and a lighter touch on watersports. Our techs know their stuff and treat your gear like it's their own.
+    </p>
+
+    <div class="rise rise-4 mt-9 flex flex-wrap gap-2.5 sm:gap-3">
+      <a href="#bootfitting" class="pill !text-cream !border-cream/35 hover:!bg-cream hover:!text-ink"><span class="w-1.5 h-1.5 rounded-full bg-ember"></span> Bootfitting</a>
+      <a href="#ski-tuning" class="pill !text-cream !border-cream/35 hover:!bg-cream hover:!text-ink"><span class="w-1.5 h-1.5 rounded-full bg-cream/60"></span> Ski tuning &amp; tech</a>
+      <a href="#bike-service" class="pill !text-cream !border-cream/35 hover:!bg-cream hover:!text-ink"><span class="w-1.5 h-1.5 rounded-full bg-forest"></span> Bike service</a>
+      <a href="#watersports-service" class="pill !text-cream !border-cream/35 hover:!bg-cream hover:!text-ink"><span class="w-1.5 h-1.5 rounded-full bg-bark"></span> Watersports</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW DROP-OFF WORKS ===== -->
+<section class="bg-cream py-16 sm:py-20 border-b border-mist">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="max-w-[640px] mb-10 sm:mb-12" data-reveal>
+      <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-stone mb-3">How it works</p>
+      <h2 class="font-display font-semibold text-ink tracking-[-0.025em] leading-[1.12] text-[26px] sm:text-[34px] lg:text-[38px]">Three steps. Honest scope. No surprises.</h2>
+      <p class="mt-4 text-ink/75 text-[16px] leading-[1.7]">Pricing on ski services depends on the work and the ski — we'd rather quote you in person than guess online. Bike service has set rates; parts are extra.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-5 sm:gap-6">
+      <div class="bg-cream rounded-2xl border border-mist shadow-soft p-6 sm:p-7 relative" data-reveal data-delay="1">
+        <span class="num-badge absolute -top-3 left-6 sm:left-7 bg-charcoal text-cream w-9 h-9 rounded-full flex items-center justify-center text-[16px]">1</span>
+        <h3 class="mt-3 font-sans font-semibold text-ink text-[19px] tracking-[-0.01em]">Call or drop in</h3>
+        <p class="mt-1 text-[12.5px] font-semibold tracking-[0.06em] uppercase text-stone">208-263-5157</p>
+        <p class="mt-3 text-ink/75 text-[15px] leading-[1.6]">Tell us what you're after — a hot wax for next weekend, a bike that's been clunking, boots that hurt by lunch. We'll talk through it and write up a real scope.</p>
+      </div>
+
+      <div class="bg-cream rounded-2xl border border-mist shadow-soft p-6 sm:p-7 relative" data-reveal data-delay="2">
+        <span class="num-badge absolute -top-3 left-6 sm:left-7 bg-charcoal text-cream w-9 h-9 rounded-full flex items-center justify-center text-[16px]">2</span>
+        <h3 class="mt-3 font-sans font-semibold text-ink text-[19px] tracking-[-0.01em]">We work the bench</h3>
+        <p class="mt-1 text-[12.5px] font-semibold tracking-[0.06em] uppercase text-stone">Typically 3–5 business days</p>
+        <p class="mt-3 text-ink/75 text-[15px] leading-[1.6]">Done by hand, on real machines, by techs with decades on the job. If something changes — a worn cable, a missing bushing — we call before we keep going.</p>
+      </div>
+
+      <div class="bg-cream rounded-2xl border border-mist shadow-soft p-6 sm:p-7 relative" data-reveal data-delay="3">
+        <span class="num-badge absolute -top-3 left-6 sm:left-7 bg-charcoal text-cream w-9 h-9 rounded-full flex items-center justify-center text-[16px]">3</span>
+        <h3 class="mt-3 font-sans font-semibold text-ink text-[19px] tracking-[-0.01em]">Pick up &amp; ride</h3>
+        <p class="mt-1 text-[12.5px] font-semibold tracking-[0.06em] uppercase text-stone">Or ski. Or surf. Or all three.</p>
+        <p class="mt-3 text-ink/75 text-[15px] leading-[1.6]">We'll walk you through what we did and why. Anything not quite right? Bring it back — we stand behind the work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOTFITTING — top billing ===== -->
+<section id="bootfitting" class="anchor bg-cream pt-20 sm:pt-28 pb-20 sm:pb-28">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
+      <div class="lg:col-span-7" data-reveal>
+        <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-ember mb-4 flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-ember"></span> Top billing · Ski services</p>
+        <h2 class="font-display font-semibold text-ink tracking-[-0.025em] leading-[1.05] text-[34px] sm:text-[52px] lg:text-[64px]">Bootfitting.</h2>
+        <p class="mt-5 font-display italic text-ink/75 text-[20px] sm:text-[24px] leading-[1.4] max-w-[34ch]">
+          The difference between a day you tolerate and a day you remember.
+        </p>
+        <p class="mt-7 text-ink/85 text-[17px] leading-[1.75] max-w-[60ch]">
+          A great boot fitting isn't a sales transaction — it's a conversation. We start with your feet, your skiing, and what's not working now. Then we work through shell sizing, custom footbeds, heat-mold, punch and grind, and on-snow follow-up until the boot disappears under you.
+        </p>
+        <p class="mt-5 text-ink/85 text-[17px] leading-[1.75] max-w-[60ch]">
+          It's slow work, and we take our time. The Schweitzer Village shop runs the winter rush, but the downtown bench fits boots year-round — and yes, we'd rather start in October than the night before opening day.
+        </p>
+
+        <div class="mt-9 flex flex-col sm:flex-row gap-3.5">
+          <a href="tel:+12082635157" class="btn btn-ember justify-center">Book a fitting · 208-263-5157</a>
+          <a href="contact.html" class="btn btn-outline-ink justify-center">Find the shop</a>
+        </div>
+      </div>
+
+      <!-- 100+ years feature card -->
+      <div class="lg:col-span-5 lg:pl-4" data-reveal data-delay="2">
+        <div class="relative rounded-2xl bg-charcoal text-cream overflow-hidden shadow-float grain">
+          <img src="brand_assets/photos/lifestyle-1.jpg" alt="" aria-hidden="true" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-[0.18]" />
+          <div class="absolute inset-0 bg-gradient-to-br from-charcoal/95 via-charcoal/85 to-forest/70"></div>
+          <div class="absolute inset-0" style="background:radial-gradient(85% 75% at 90% 10%, rgba(184,71,44,.18), transparent 55%);"></div>
+
+          <div class="relative z-[2] p-8 sm:p-10">
+            <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-cream/55 mb-5">On the bench</p>
+            <div class="font-display font-black leading-[0.85] tracking-[-0.02em] text-[112px] sm:text-[136px] text-cream">100<span class="text-ember">+</span></div>
+            <p class="mt-4 text-[12.5px] font-semibold tracking-[0.16em] uppercase text-cream/65">Years of combined<br>bootfitting experience</p>
+
+            <hr class="my-7 border-cream/15" />
+
+            <p class="text-[12px] font-semibold tracking-[0.16em] uppercase text-cream/55 mb-4">What a fitting looks like</p>
+            <ol class="space-y-3 text-[14.5px] text-cream/85">
+              <li class="flex gap-3"><span class="num-badge text-ember text-[13px] mt-0.5 shrink-0">01</span><span>Foot assessment — shape, volume, alignment, history.</span></li>
+              <li class="flex gap-3"><span class="num-badge text-ember text-[13px] mt-0.5 shrink-0">02</span><span>Shell sizing &amp; selection from the right brands for your foot.</span></li>
+              <li class="flex gap-3"><span class="num-badge text-ember text-[13px] mt-0.5 shrink-0">03</span><span>Custom footbed, heat-mold liner, and any punch or grind work.</span></li>
+              <li class="flex gap-3"><span class="num-badge text-ember text-[13px] mt-0.5 shrink-0">04</span><span>On-snow follow-up — bring them back, we'll dial it in.</span></li>
+            </ol>
+
+            <p class="mt-7 pt-5 border-t border-cream/12 text-[13px] text-cream/55 leading-[1.6]">Pricing varies by boot and work involved. We quote in person — <a href="tel:+12082635157" class="text-cream/85 underline underline-offset-2 hover:text-cream transition-colors">call to book a fitting</a>.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKI TUNING & TECH ===== -->
+<section id="ski-tuning" class="anchor bg-cream pb-20 sm:pb-28 border-t border-mist pt-20 sm:pt-28">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
+      <div class="lg:col-span-5" data-reveal>
+        <div class="rounded-2xl overflow-hidden bg-charcoal shadow-lift aspect-[4/5] lg:sticky lg:top-[100px]">
+          <img src="brand_assets/photos/tools.jpg" alt="Tools and tuning bench inside Alpine Shop" loading="lazy" class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+      <div class="lg:col-span-7" data-reveal data-delay="1">
+        <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-stone mb-3 flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-charcoal"></span> Ski tuning &amp; tech</p>
+        <h2 class="font-display font-semibold text-ink tracking-[-0.025em] leading-[1.1] text-[30px] sm:text-[42px] lg:text-[48px]">Hand-tuned. Stone-ground. Hot-waxed.</h2>
+        <p class="mt-5 text-ink/80 text-[17px] leading-[1.7] max-w-[58ch]">
+          We don't run skis through a conveyor and call it a tune. Bases get read, edges get set to how you ski, and the wax gets matched to the conditions you're skiing in. Bring in a beat-up rock ski or a brand-new pair of fresh — we treat them the same.
+        </p>
+
+        <div class="mt-8">
+          <div class="svc-row">
+            <div>
+              <h3 class="font-sans font-semibold text-ink text-[19px] tracking-[-0.005em]">Base grinding</h3>
+              <p class="mt-1.5 text-ink/70 text-[15px] leading-[1.6] max-w-[52ch]">Stone-ground flat, structured to conditions. Brings dead bases back to life and sets up the rest of the tune.</p>
+            </div>
+            <div class="md:text-right md:pl-6 shrink-0">
+              <p class="text-[12px] font-semibold tracking-[0.12em] uppercase text-stone">Pricing</p>
+              <p class="font-display text-ink text-[17px] leading-tight mt-0.5">Quoted in person</p>
+              <a href="tel:+12082635157" class="mt-2 inline-block text-[12.5px] font-semibold tracking-[0.04em] uppercase text-ember border-b border-ember/40 hover:border-ember transition-colors pb-0.5">Book in-store</a>
+            </div>
+          </div>
+
+          <div class="svc-row">
+            <div>
+              <h3 class="font-sans font-semibold text-ink text-[19px] tracking-[-0.005em]">Edge tuning</h3>
+              <p class="mt-1.5 text-ink/70 text-[15px] leading-[1.6] max-w-[52ch]">Side and base bevels set to how you ski — racy on hardpack, mellower for soft snow and trees. Detune at tip and tail where you want it.</p>
+            </div>
+            <div class="md:text-right md:pl-6 shrink-0">
+              <p class="text-[12px] font-semibold tracking-[0.12em] uppercase text-stone">Pricing</p>
+              <p class="font-display text-ink text-[17px] leading-tight mt-0.5">Quoted in person</p>
+              <a href="tel:+12082635157" class="mt-2 inline-block text-[12.5px] font-semibold tracking-[0.04em] uppercase text-ember border-b border-ember/40 hover:border-ember transition-colors pb-0.5">Book in-store</a>
+            </div>
+          </div>
+
+          <div class="svc-row">
+            <div>
+              <h3 class="font-sans font-semibold text-ink text-[19px] tracking-[-0.005em]">Hot wax</h3>
+              <p class="mt-1.5 text-ink/70 text-[15px] leading-[1.6] max-w-[52ch]">Iron-applied wax, matched to temperature. Faster, smoother, and a lot kinder to your bases than the bottle stuff.</p>
+            </div>
+            <div class="md:text-right md:pl-6 shrink-0">
+              <p class="text-[12px] font-semibold tracking-[0.12em] uppercase text-stone">Pricing</p>
+              <p class="font-display text-ink text-[17px] leading-tight mt-0.5">Quoted in person</p>
+              <a href="tel:+12082635157" class="mt-2 inline-block text-[12.5px] font-semibold tracking-[0.04em] uppercase text-ember border-b border-ember/40 hover:border-ember transition-colors pb-0.5">Book in-store</a>
+            </div>
+          </div>
+
+          <div class="svc-row">
+            <div>
+              <h3 class="font-sans font-semibold text-ink text-[19px] tracking-[-0.005em]">Binding mounts &amp; adjustments</h3>
+              <p class="mt-1.5 text-ink/70 text-[15px] leading-[1.6] max-w-[52ch]">Drilled, mounted, and torqued to spec. DIN set to your weight, height, ability and boot sole length, on a real test jig. Bring your boots.</p>
+            </div>
+            <div class="md:text-right md:pl-6 shrink-0">
+              <p class="text-[12px] font-semibold tracking-[0.12em] uppercase text-stone">Pricing</p>
+              <p class="font-display text-ink text-[17px] leading-tight mt-0.5">Quoted in person</p>
+              <a href="tel:+12082635157" class="mt-2 inline-block text-[12.5px] font-semibold tracking-[0.04em] uppercase text-ember border-b border-ember/40 hover:border-ember transition-colors pb-0.5">Book in-store</a>
+            </div>
+          </div>
+        </div>
+
+        <p class="mt-7 text-ink/65 text-[14.5px] leading-[1.65] max-w-[60ch]">Ski services run year-round on the downtown bench. Heaviest in November–March; book ahead during the winter rush. Schweitzer Village shop handles in-season tunes right at the mountain.</p>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BIKE SERVICES — forest section for variety ===== -->
+<section id="bike-service" class="anchor bg-forest text-cream py-20 sm:py-28 grain">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-12 sm:mb-14" data-reveal>
+      <div class="lg:col-span-8">
+        <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-cream/55 mb-3 flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-ember"></span> Bike service · in season now</p>
+        <h2 class="font-display font-semibold text-cream tracking-[-0.025em] leading-[1.1] text-[30px] sm:text-[42px] lg:text-[50px]">Set rates. Real bench. Parts at cost.</h2>
+        <p class="mt-5 text-cream/80 text-[17px] leading-[1.7] max-w-[60ch]">Two ways to bring it in. Sport Tune is the full once-over most bikes need a couple times a season. Shop Service is the ala carte rate for everything else — flats to fork rebuilds. Parts aren't included; we use what fits your bike and tell you the price first.</p>
+      </div>
+      <div class="lg:col-span-4 lg:text-right">
+        <a href="tel:+12082635157" class="btn btn-ember justify-center sm:inline-flex">Book a service · 208-263-5157</a>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-5 sm:gap-7">
+
+      <!-- Sport Tune -->
+      <article class="bg-cream text-ink rounded-2xl overflow-hidden shadow-float flex flex-col" data-reveal data-delay="1">
+        <div class="p-7 sm:p-8 flex-1 flex flex-col">
+          <div class="flex items-start justify-between gap-4 mb-2">
+            <span class="text-[11px] font-semibold tracking-[0.16em] uppercase text-ember bg-ember/10 px-2.5 py-1 rounded-full">Most common</span>
+            <span class="font-display font-bold text-ink text-[34px] sm:text-[42px] leading-none tracking-[-0.02em]">$80</span>
+          </div>
+          <h3 class="font-display font-semibold text-ink text-[26px] sm:text-[30px] leading-tight">Sport Tune</h3>
+          <p class="mt-3 text-ink/80 text-[15.5px] leading-[1.65]">The full once-over. Check &amp; adjust brakes, drivetrain, and shifting. Full lube, thorough inspection of what your bike actually needs. We'll flag anything that's wearing out before it strands you.</p>
+
+          <p class="mt-6 text-[12px] font-semibold tracking-[0.14em] uppercase text-stone">What's included</p>
+          <ul class="mt-3 space-y-2.5 text-[15px] text-ink/80">
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-ember shrink-0"></span> Brake check &amp; pad/rotor inspection</li>
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-ember shrink-0"></span> Drivetrain clean, lube &amp; shift adjustment</li>
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-ember shrink-0"></span> Headset, hubs &amp; bottom-bracket check</li>
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-ember shrink-0"></span> Tire &amp; tubeless sealant top-off if needed</li>
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-ember shrink-0"></span> Frame wipe-down and honest write-up</li>
+          </ul>
+
+          <div class="mt-auto pt-6 mt-6 border-t border-mist">
+            <p class="text-[12.5px] text-stone">Parts (cables, pads, sealant, etc.) at cost if needed — we'll call first.</p>
+            <div class="mt-4 flex flex-wrap gap-2.5">
+              <a href="tel:+12082635157" class="btn btn-ember !py-2.5 !px-5 !text-[13px]">Book a Sport Tune</a>
+              <a href="contact.html" class="btn btn-outline-ink !py-2.5 !px-4 !text-[13px]">Drop off in person</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Shop Service -->
+      <article class="bg-cream text-ink rounded-2xl overflow-hidden shadow-float flex flex-col" data-reveal data-delay="2">
+        <div class="p-7 sm:p-8 flex-1 flex flex-col">
+          <div class="flex items-start justify-between gap-4 mb-2">
+            <span class="text-[11px] font-semibold tracking-[0.16em] uppercase text-forest bg-forest/10 px-2.5 py-1 rounded-full">Ala carte</span>
+            <span class="font-display font-bold text-ink text-[34px] sm:text-[42px] leading-none tracking-[-0.02em]">$80<span class="font-sans font-medium text-stone text-[15px] tracking-normal">/hr</span></span>
+          </div>
+          <h3 class="font-display font-semibold text-ink text-[26px] sm:text-[30px] leading-tight">Shop Service</h3>
+          <p class="mt-3 text-ink/80 text-[15.5px] leading-[1.65]">For everything that isn't a full tune. Quick adjustments, suspension service, e-bike updates, wheel work — billed in real time, no padding.</p>
+
+          <p class="mt-6 text-[12px] font-semibold tracking-[0.14em] uppercase text-stone">On the menu</p>
+          <ul class="mt-3 grid sm:grid-cols-2 gap-x-5 gap-y-2.5 text-[14.5px] text-ink/80">
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-forest shrink-0"></span> Brake bleeds</li>
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-forest shrink-0"></span> Derailleur adjustment</li>
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-forest shrink-0"></span> Flat repair</li>
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-forest shrink-0"></span> E-bike updates <span class="text-stone">(Shimano &amp; Specialized)</span></li>
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-forest shrink-0"></span> Tubeless conversion / refresh</li>
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-forest shrink-0"></span> Wheel truing</li>
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-forest shrink-0"></span> Spoke replacement</li>
+            <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-forest shrink-0"></span> Suspension air-can seals <span class="text-stone">(Fox &amp; RockShox)</span></li>
+            <li class="flex gap-3 sm:col-span-2"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-forest shrink-0"></span> Fork lowers — 50hr service, wiper seals &amp; oil</li>
+          </ul>
+
+          <div class="mt-auto pt-6 mt-6 border-t border-mist">
+            <p class="text-[12.5px] text-stone">Prices do not include parts. Bigger jobs — we'll estimate before we start.</p>
+            <div class="mt-4 flex flex-wrap gap-2.5">
+              <a href="tel:+12082635157" class="btn btn-ember !py-2.5 !px-5 !text-[13px]">Book Shop Service</a>
+              <a href="contact.html" class="btn btn-outline-ink !py-2.5 !px-4 !text-[13px]">Drop off in person</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="mt-9 text-cream/70 text-[14.5px] leading-[1.65] max-w-[68ch]">Service slots fill up on summer Fridays — call ahead if you've got a weekend trip planned. <a href="tel:+12082635157" class="text-cream underline underline-offset-2 decoration-cream/35 hover:decoration-cream transition-colors">208-263-5157</a>.</p>
+  </div>
+</section>
+
+<!-- ===== WATERSPORTS SERVICE — light touch ===== -->
+<section id="watersports-service" class="anchor bg-cream py-20 sm:py-28">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+      <div class="lg:col-span-7" data-reveal>
+        <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-bark mb-3 flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-bark"></span> Watersports — lighter touch</p>
+        <h2 class="font-display font-semibold text-ink tracking-[-0.025em] leading-[1.12] text-[28px] sm:text-[40px] lg:text-[44px]">Wax. Fins. Ding checks.</h2>
+        <p class="mt-5 text-ink/80 text-[17px] leading-[1.7] max-w-[58ch]">We're not running a full board factory — but we'll wax up your waterskis, true a fin, give a board a quick once-over before the weekend, and tell you straight if something needs a real repair shop. Drop in on the way to the lake.</p>
+        <ul class="mt-7 space-y-2.5 text-[15.5px] text-ink/80">
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-bark shrink-0"></span> Wakeboard &amp; wakesurf wax</li>
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-bark shrink-0"></span> Water-ski edge tuning</li>
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-bark shrink-0"></span> Fin install &amp; adjustment</li>
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-bark shrink-0"></span> Quick ding &amp; rail check</li>
+        </ul>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="tel:+12082635157" class="btn btn-ember !py-3 !px-6">Call before you come</a>
+          <a href="shop.html#watersports" class="btn btn-outline-ink !py-3 !px-6">Shop watersports</a>
+        </div>
+      </div>
+      <div class="lg:col-span-5" data-reveal data-delay="2">
+        <div class="rounded-2xl overflow-hidden bg-charcoal shadow-lift aspect-[4/5]">
+          <img src="brand_assets/photos/watersports.jpg" alt="Watersports gear at Alpine Shop" loading="lazy" class="w-full h-full object-cover" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY SERVICE HERE — closing pitch ===== -->
+<section class="relative bg-charcoal text-cream overflow-hidden grain">
+  <img src="brand_assets/photos/lifestyle-4.jpg" alt="" aria-hidden="true" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-[0.16]" />
+  <div class="absolute inset-0 bg-gradient-to-b from-charcoal via-charcoal/88 to-charcoal"></div>
+  <div class="absolute inset-0" style="background:radial-gradient(85% 95% at 80% 5%, rgba(184,71,44,.16), transparent 55%), radial-gradient(85% 90% at 8% 95%, rgba(45,63,46,.45), transparent 60%);"></div>
+
+  <div class="relative z-[2] max-w-5xl mx-auto px-5 sm:px-8 py-24 sm:py-32 text-center">
+    <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-cream/55 mb-7" data-reveal>Why service here, not somewhere else</p>
+    <h2 class="font-display font-semibold text-cream tracking-[-0.025em] leading-[1.12] text-[30px] sm:text-[44px] lg:text-[54px] max-w-[24ch] mx-auto" data-reveal data-delay="1">
+      Because we've been doing this since 1966.
+    </h2>
+    <p class="mt-7 text-cream/85 text-[17px] sm:text-[19px] leading-[1.7] max-w-[58ch] mx-auto" data-reveal data-delay="2">
+      Because our techs treat your gear like their own. Because we're the shop premium brands trust to sell their stuff — and we treat your service the same way.
+    </p>
+    <div class="mt-10 flex flex-col sm:flex-row gap-3.5 justify-center" data-reveal data-delay="3">
+      <a href="tel:+12082635157" class="btn btn-ember justify-center">Call 208-263-5157</a>
+      <a href="contact.html" class="btn btn-outline-cream justify-center">Drop in · Mon–Sat 10–5</a>
+    </div>
+    <p class="mt-10 font-display italic text-cream/75 text-[20px]" data-reveal data-delay="3">Now get outside &amp; explore.</p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-ink text-cream/75">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-16 sm:pt-20 pb-10">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
+      <div class="lg:col-span-4">
+        <div class="flex items-center gap-2.5 mb-4">
+          <svg viewBox="0 0 28 28" class="w-7 h-7 text-cream" fill="none" aria-hidden="true">
+            <path d="M14 3 L25 24 L3 24 Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9.4 24 L14 14.5 L18.6 24 Z" fill="currentColor"/>
+          </svg>
+          <span class="font-display font-semibold text-cream text-lg tracking-[-0.01em]">Alpine Shop</span>
+        </div>
+        <p class="text-cream/65 text-[15px] leading-[1.7] max-w-[34ch]">Family-owned outdoor outfitter in Sandpoint, Idaho. Snow sports, watersports, bikes, apparel, and expert service since 1966.</p>
+        <p class="mt-5 font-display italic text-cream text-[19px]">Now get outside &amp; explore.</p>
+        <div class="mt-6 flex items-center gap-3">
+          <a href="https://www.facebook.com/AlpineShopSandpoint" target="_blank" rel="noopener" aria-label="Alpine Shop on Facebook" class="w-10 h-10 rounded-full border border-cream/20 flex items-center justify-center text-cream/70 hover:text-cream hover:border-cream/50 transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5H17V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.6V13h2.7v8h3.2z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/alpineshopsp/" target="_blank" rel="noopener" aria-label="Alpine Shop on Instagram" class="w-10 h-10 rounded-full border border-cream/20 flex items-center justify-center text-cream/70 hover:text-cream hover:border-cream/50 transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2">
+        <p class="text-[12px] font-semibold tracking-[0.16em] uppercase text-cream/45 mb-4">Explore</p>
+        <ul class="space-y-2.5 text-[15px]">
+          <li><a href="index.html" class="hover:text-cream transition-colors">Home</a></li>
+          <li><a href="shop.html" class="hover:text-cream transition-colors">Shop</a></li>
+          <li><a href="services.html" class="text-cream/90 hover:text-cream transition-colors">Services</a></li>
+          <li><a href="rentals.html" class="hover:text-cream transition-colors">Rentals</a></li>
+          <li><a href="about.html" class="hover:text-cream transition-colors">About</a></li>
+          <li><a href="contact.html" class="hover:text-cream transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3">
+        <p class="text-[12px] font-semibold tracking-[0.16em] uppercase text-cream/45 mb-4">Downtown Sandpoint</p>
+        <address class="not-italic text-[15px] leading-[1.7] text-cream/65">
+          213 Church Street<br>Sandpoint, Idaho 83864<br>
+          <a href="tel:+12082635157" class="text-cream/85 hover:text-cream transition-colors">208-263-5157</a><br>
+          <span class="text-cream/55">Mon–Sat 10am–5pm · Sun 10am–4pm</span><br>
+          <a href="https://maps.app.goo.gl/QtYCZWyLTbPW2X2t6" target="_blank" rel="noopener" class="inline-block mt-2 text-cream/85 hover:text-cream underline underline-offset-2 transition-colors">Directions →</a>
+        </address>
+      </div>
+
+      <div class="lg:col-span-3">
+        <p class="text-[12px] font-semibold tracking-[0.16em] uppercase text-cream/45 mb-4">Schweitzer Village</p>
+        <address class="not-italic text-[15px] leading-[1.7] text-cream/65">
+          166 Village Lane<br>Sandpoint, Idaho 83864<br>
+          <a href="tel:+12082551660" class="text-cream/85 hover:text-cream transition-colors">208-255-1660</a><br>
+          <span class="text-cream/55">Closed for summer — opens winter season</span><br>
+          <a href="https://maps.app.goo.gl/ourHRRa39GwSVQx26" target="_blank" rel="noopener" class="inline-block mt-2 text-cream/85 hover:text-cream underline underline-offset-2 transition-colors">Directions →</a>
+        </address>
+      </div>
+    </div>
+
+    <div class="mt-14 pt-7 border-t border-cream/12 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-[13px] text-cream/45">
+      <p>© 2026 Alpine Shop. All rights reserved.</p>
+      <p class="sm:text-right max-w-[60ch]"><span class="text-cream/65 font-medium">Unofficial Preview</span> — Built by Michael Perin as a demonstration. Not affiliated with or endorsed by Alpine Shop.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var nav = document.getElementById('nav');
+    function onScroll() {
+      if (window.scrollY > 36) nav.classList.add('nav--solid');
+      else nav.classList.remove('nav--solid');
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+
+  (function () {
+    var btn = document.getElementById('menuBtn');
+    var menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', function () {
+      var open = menu.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    menu.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); });
+    });
+  })();
+
+  (function () {
+    var els = document.querySelectorAll('[data-reveal]');
+    if (navigator.webdriver || !('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('is-visible'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function (e) { io.observe(e); });
+  })();
+</script>
+</body>
+</html>
