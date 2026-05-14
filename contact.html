@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Contact — Alpine Shop · Visit, Call, or Write Us in Sandpoint, Idaho</title>
+<meta name="description" content="Two locations in Sandpoint, Idaho. Downtown at 213 Church Street, year-round. Schweitzer Village at 166 Village Lane, winter season. Click to call, get directions, or send us a note." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          charcoal: '#1A1D1B',
+          cream:    '#F2EDE4',
+          forest:   '#2D3F2E',
+          ember:    '#B8472C',
+          bark:     '#5A4632',
+          stone:    '#8A8A82',
+          mist:     '#DDD8CE',
+          ink:      '#0E0F0E',
+        },
+        fontFamily: {
+          display: ['Fraunces', 'Georgia', 'serif'],
+          sans:    ['Inter', 'system-ui', 'sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-feature-settings: "ss01"; -webkit-font-smoothing: antialiased; }
+  ::selection { background: #B8472C; color: #F2EDE4; }
+
+  .font-display { font-optical-sizing: auto; }
+
+  .shadow-soft  { box-shadow: 0 1px 2px rgba(26,29,27,0.04), 0 8px 24px rgba(26,29,27,0.08); }
+  .shadow-float { box-shadow: 0 2px 4px rgba(26,29,27,0.06), 0 18px 48px rgba(26,29,27,0.16); }
+  .shadow-lift  { box-shadow: 0 1px 2px rgba(26,29,27,0.05), 0 12px 32px rgba(26,29,27,0.12); }
+
+  .grain { position: relative; }
+  .grain::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    opacity: 0.07; mix-blend-mode: overlay;
+  }
+
+  #nav { transition: background-color .35s cubic-bezier(.4,0,.2,1), box-shadow .35s cubic-bezier(.4,0,.2,1), border-color .35s cubic-bezier(.4,0,.2,1); }
+  #nav.nav--solid { background-color: rgba(26,29,27,.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom-color: rgba(242,237,228,.10); box-shadow: 0 8px 30px rgba(0,0,0,.22); }
+
+  @keyframes riseIn { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+  .rise { opacity: 0; animation: riseIn .9s cubic-bezier(.34,1.56,.64,1) forwards; }
+  .rise-1 { animation-delay: .12s; } .rise-2 { animation-delay: .26s; }
+  .rise-3 { animation-delay: .40s; } .rise-4 { animation-delay: .54s; }
+
+  [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .8s cubic-bezier(.4,0,.2,1), transform .8s cubic-bezier(.4,0,.2,1); }
+  [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+  [data-reveal][data-delay="1"] { transition-delay: .07s; }
+  [data-reveal][data-delay="2"] { transition-delay: .14s; }
+  [data-reveal][data-delay="3"] { transition-delay: .21s; }
+
+  .anchor { scroll-margin-top: 116px; }
+
+  /* Buttons */
+  .btn { display:inline-flex; align-items:center; gap:.55rem; font-weight:600; font-size:.95rem; letter-spacing:.005em; border-radius:9999px; padding:.85rem 1.7rem; transition: transform .25s cubic-bezier(.34,1.56,.64,1), background-color .3s cubic-bezier(.4,0,.2,1), color .3s, border-color .3s, box-shadow .3s; }
+  .btn:active { transform: translateY(0) scale(.985); }
+  .btn-ember { background:#B8472C; color:#F2EDE4; box-shadow: 0 2px 6px rgba(184,71,44,.28), 0 10px 28px rgba(184,71,44,.18); }
+  .btn-ember:hover { background:#5A4632; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(90,70,50,.3), 0 16px 38px rgba(90,70,50,.22); }
+  .btn-outline-cream { border:1px solid rgba(242,237,228,.55); color:#F2EDE4; }
+  .btn-outline-cream:hover { border-color:#F2EDE4; background:rgba(242,237,228,.08); transform: translateY(-2px); }
+  .btn-ink { background:#0E0F0E; color:#F2EDE4; }
+  .btn-ink:hover { background:#2D3F2E; transform: translateY(-2px); }
+  .btn-outline-ink { border:1px solid rgba(14,15,14,.35); color:#0E0F0E; }
+  .btn-outline-ink:hover { border-color:#0E0F0E; background:rgba(14,15,14,.04); transform: translateY(-2px); }
+
+  a, button { outline: none; }
+  a:focus-visible, button:focus-visible, .btn:focus-visible { outline: 2px solid #B8472C; outline-offset: 3px; border-radius: 6px; }
+
+  .num-badge { font-family: Fraunces, Georgia, serif; font-weight: 700; font-feature-settings: "lnum"; }
+
+  /* Status pill */
+  .status-pill { display:inline-flex; align-items:center; gap:.5rem; font-size:12px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; padding:.4rem .85rem; border-radius:9999px; }
+  .status-pill .dot { width:.5rem; height:.5rem; border-radius:9999px; display:inline-block; }
+  .status-pill .dot.pulse { animation: pulse 2s cubic-bezier(.4,0,.2,1) infinite; }
+  @keyframes pulse { 0%,100%{ opacity:1; transform:scale(1);} 50%{ opacity:.4; transform:scale(1.4);} }
+  .status-open { background:rgba(45,63,46,.10); color:#2D3F2E; }
+  .status-open .dot { background:#2D3F2E; }
+  .status-closed { background:rgba(90,70,50,.10); color:#5A4632; }
+  .status-closed .dot { background:#5A4632; }
+  .status-pill-dark { background:rgba(242,237,228,.10); color:#F2EDE4; }
+  .status-pill-dark .dot { background:#B8472C; }
+
+  /* Form inputs */
+  .field-label { display:block; font-size:12px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:#5A4632; margin-bottom:.5rem; }
+  .field-input,
+  .field-textarea,
+  .field-select {
+    width:100%; background:#F2EDE4; color:#0E0F0E;
+    border:1px solid rgba(14,15,14,.18);
+    border-radius:12px; padding:.85rem 1rem;
+    font-family: Inter, system-ui, sans-serif;
+    font-size:15.5px; line-height:1.5;
+    transition: border-color .25s cubic-bezier(.4,0,.2,1), box-shadow .25s, background-color .25s;
+  }
+  .field-textarea { resize:vertical; min-height:140px; }
+  .field-input:hover, .field-textarea:hover, .field-select:hover { border-color: rgba(14,15,14,.32); }
+  .field-input:focus, .field-textarea:focus, .field-select:focus {
+    outline: none;
+    border-color:#B8472C;
+    box-shadow: 0 0 0 4px rgba(184,71,44,.12);
+    background:#FFFCF6;
+  }
+  .field-select {
+    appearance:none; -webkit-appearance:none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8' viewBox='0 0 14 8' fill='none'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%230E0F0E' stroke-opacity='.55' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 1rem center; padding-right: 2.5rem;
+  }
+
+  /* Radio group as pills */
+  .radio-pill { display:inline-flex; align-items:center; gap:.5rem; padding:.55rem 1rem; border-radius:9999px; border:1px solid rgba(14,15,14,.18); font-size:13.5px; font-weight:500; cursor:pointer; transition: background-color .25s, border-color .25s, color .25s; }
+  .radio-pill input { position:absolute; opacity:0; pointer-events:none; }
+  .radio-pill .rb-dot { width:.85rem; height:.85rem; border-radius:9999px; border:1.5px solid rgba(14,15,14,.35); position:relative; transition: border-color .2s; }
+  .radio-pill .rb-dot::after { content:""; position:absolute; inset:2px; border-radius:9999px; background:#B8472C; opacity:0; transition: opacity .2s; }
+  .radio-pill:hover { border-color: rgba(14,15,14,.35); background: rgba(14,15,14,.025); }
+  .radio-pill:has(input:checked) { border-color:#B8472C; background: rgba(184,71,44,.06); color:#0E0F0E; }
+  .radio-pill:has(input:checked) .rb-dot { border-color:#B8472C; }
+  .radio-pill:has(input:checked) .rb-dot::after { opacity:1; }
+  .radio-pill:has(input:focus-visible) { box-shadow: 0 0 0 3px rgba(184,71,44,.18); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rise, [data-reveal], .status-pill .dot.pulse { animation: none !important; opacity: 1 !important; transform: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+
+<body class="bg-cream text-ink font-sans antialiased">
+
+<!-- ===== Disclaimer bar ===== -->
+<div class="bg-charcoal text-cream/85 text-[13px] leading-snug tracking-[0.01em] text-center px-4 py-2.5">
+  <span class="font-medium text-cream">Unofficial Preview</span> — Built by Matt Perin as a demonstration. Not affiliated with or endorsed by Alpine Shop.
+</div>
+
+<!-- ===== Nav ===== -->
+<nav id="nav" class="sticky top-0 z-50 border-b border-transparent bg-charcoal">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="h-[72px] flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0 group">
+        <svg viewBox="0 0 28 28" class="w-7 h-7 text-cream" fill="none" aria-hidden="true">
+          <path d="M14 3 L25 24 L3 24 Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M9.4 24 L14 14.5 L18.6 24 Z" fill="currentColor"/>
+        </svg>
+        <span class="font-display font-semibold text-cream text-lg tracking-[-0.01em] leading-none">Alpine Shop</span>
+      </a>
+
+      <div class="hidden lg:flex items-center gap-7 text-[14.5px] font-medium text-cream/80">
+        <a href="index.html" class="hover:text-cream transition-colors">Home</a>
+        <a href="shop.html" class="hover:text-cream transition-colors">Shop</a>
+        <a href="services.html" class="hover:text-cream transition-colors">Services</a>
+        <a href="rentals.html" class="hover:text-cream transition-colors">Rentals</a>
+        <a href="about.html" class="hover:text-cream transition-colors">About</a>
+        <a href="contact.html" class="text-cream transition-colors" aria-current="page">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+12082635157" class="hidden sm:inline-flex items-center gap-2 text-[13.5px] font-semibold tracking-[0.02em] text-cream/85 hover:text-cream transition-colors">
+          <svg viewBox="0 0 20 20" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M2 4.5C2 3.7 2.7 3 3.5 3H6c.6 0 1.1.4 1.3 1l1 3c.1.5 0 1-.4 1.3L6.6 11a12 12 0 0 0 5 5l1.7-2.3c.3-.4.8-.5 1.3-.4l3 1c.6.2 1 .7 1 1.3v2.5c0 .8-.7 1.5-1.5 1.5C8.6 21 2 14.4 2 4.5Z"/></svg>
+          208-263-5157
+        </a>
+        <a href="#send-note" class="hidden md:inline-flex btn btn-outline-cream !py-2.5 !px-5 !text-[13.5px]">Send a note</a>
+        <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center w-10 h-10 -mr-2 text-cream" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="lg:hidden hidden bg-charcoal/97 backdrop-blur-md border-t border-cream/10">
+    <div class="px-6 py-5 flex flex-col gap-1 text-cream">
+      <a href="index.html" class="py-2.5 text-lg font-display">Home</a>
+      <a href="shop.html" class="py-2.5 text-lg font-display">Shop</a>
+      <a href="services.html" class="py-2.5 text-lg font-display">Services</a>
+      <a href="rentals.html" class="py-2.5 text-lg font-display">Rentals</a>
+      <a href="about.html" class="py-2.5 text-lg font-display">About</a>
+      <a href="contact.html" class="py-2.5 text-lg font-display text-ember">Contact</a>
+      <a href="tel:+12082635157" class="mt-3 btn btn-ember justify-center">Call the shop — 208-263-5157</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="relative overflow-hidden grain bg-charcoal">
+  <img src="brand_assets/photos/shop-exterior.jpg" alt="Alpine Shop storefront in downtown Sandpoint with the Since 1966 sign and red water skis" class="absolute inset-0 w-full h-full object-cover object-[center_35%]" />
+  <div class="absolute inset-0 bg-charcoal/60"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-charcoal/85 via-charcoal/40 to-charcoal/85"></div>
+  <div class="absolute inset-0" style="background:radial-gradient(95% 70% at 88% 10%, rgba(184,71,44,.18), transparent 55%), radial-gradient(80% 75% at 4% 95%, rgba(45,63,46,.42), transparent 60%);"></div>
+
+  <div class="relative z-[2] max-w-7xl mx-auto px-5 sm:px-8 pt-20 sm:pt-24 lg:pt-28 pb-16 sm:pb-20">
+    <p class="rise rise-1 text-[12px] sm:text-[13px] font-semibold tracking-[0.22em] uppercase text-cream/70 mb-5 flex items-center gap-3">
+      <span class="inline-block w-8 h-px bg-cream/45"></span>
+      Visit · Call · Write
+    </p>
+    <h1 class="rise rise-2 font-display font-semibold text-cream tracking-[-0.03em] leading-[1.02] text-[42px] sm:text-[64px] lg:text-[88px] max-w-[20ch]">
+      Two doors, one shop.
+    </h1>
+    <p class="rise rise-3 mt-6 text-cream/85 text-[16.5px] sm:text-[19px] leading-[1.65] max-w-[58ch]">
+      Downtown Sandpoint runs year-round. The Schweitzer Village shop runs with the lifts. Either way — we'd rather see you in person than answer a form.
+    </p>
+
+    <div class="rise rise-4 mt-9 flex flex-wrap gap-3">
+      <a href="tel:+12082635157" class="btn btn-ember">Call · 208-263-5157</a>
+      <a href="#locations" class="btn btn-outline-cream">Find the shop</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUICK FACTS BAR ===== -->
+<section class="bg-cream border-b border-mist">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 py-7 sm:py-9">
+    <div class="grid sm:grid-cols-3 gap-7 sm:gap-10">
+
+      <div class="flex items-start gap-4">
+        <span class="shrink-0 w-11 h-11 rounded-full bg-ember/10 text-ember flex items-center justify-center">
+          <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5C3 4.7 3.7 4 4.5 4H7c.6 0 1.1.4 1.3 1l1.3 3.9c.2.5 0 1.1-.4 1.5L7.6 11.7a13 13 0 0 0 5 5l1.3-1.5c.4-.4 1-.6 1.5-.4L19.3 16c.6.2 1 .7 1 1.3v2.5c0 .8-.7 1.5-1.5 1.5C9.7 21.3 3 14.6 3 5.5Z"/></svg>
+        </span>
+        <div>
+          <p class="text-[12px] font-semibold tracking-[0.16em] uppercase text-stone">Call us</p>
+          <p class="mt-1 font-display text-ink text-[19px] tracking-[-0.01em] leading-tight">
+            <a href="tel:+12082635157" class="hover:text-ember transition-colors">208-263-5157</a>
+          </p>
+          <p class="text-[13.5px] text-ink/65 mt-0.5">Downtown · year-round</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4">
+        <span class="shrink-0 w-11 h-11 rounded-full bg-forest/10 text-forest flex items-center justify-center">
+          <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </span>
+        <div>
+          <p class="text-[12px] font-semibold tracking-[0.16em] uppercase text-stone">Open today</p>
+          <p id="todayHours" class="mt-1 font-display text-ink text-[19px] tracking-[-0.01em] leading-tight">10am – 5pm</p>
+          <p class="text-[13.5px] text-ink/65 mt-0.5">Mon–Sat 10–5 · Sun 10–4</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4">
+        <span class="shrink-0 w-11 h-11 rounded-full bg-bark/10 text-bark flex items-center justify-center">
+          <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.2-7-12a7 7 0 1 1 14 0c0 4.8-7 12-7 12Z"/><circle cx="12" cy="9.5" r="2.6"/></svg>
+        </span>
+        <div>
+          <p class="text-[12px] font-semibold tracking-[0.16em] uppercase text-stone">Drop in</p>
+          <p class="mt-1 font-display text-ink text-[19px] tracking-[-0.01em] leading-tight">213 Church St.</p>
+          <p class="text-[13.5px] text-ink/65 mt-0.5">Sandpoint, ID 83864</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOCATIONS — two big cards with maps ===== -->
+<section id="locations" class="anchor bg-cream py-20 sm:py-28">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+
+    <div class="max-w-[640px] mb-12 sm:mb-14" data-reveal>
+      <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-ember mb-3 flex items-center gap-3">
+        <span class="w-1.5 h-1.5 rounded-full bg-ember"></span> Where to find us
+      </p>
+      <h2 class="font-display font-semibold text-ink tracking-[-0.025em] leading-[1.08] text-[30px] sm:text-[44px] lg:text-[50px]">In town &amp; on the mountain.</h2>
+      <p class="mt-4 text-ink/75 text-[16px] leading-[1.7]">Both numbers ring through to a person — leave a message if we don't pick up and we'll call you back the same day.</p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-7 lg:gap-10">
+
+      <!-- Downtown -->
+      <article class="rounded-2xl bg-cream border border-mist shadow-lift overflow-hidden flex flex-col" data-reveal data-delay="1">
+        <div class="relative aspect-[5/3] bg-charcoal overflow-hidden border-b border-mist">
+          <iframe
+            src="https://www.google.com/maps?q=213+Church+Street,+Sandpoint,+ID+83864&z=16&output=embed"
+            class="w-full h-full block"
+            style="border:0;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Map of Alpine Shop downtown Sandpoint"
+            aria-label="Google Map showing Alpine Shop at 213 Church Street, Sandpoint, Idaho"></iframe>
+        </div>
+
+        <div class="p-7 sm:p-8 flex-1 flex flex-col">
+          <div class="flex items-center justify-between gap-3 flex-wrap mb-4">
+            <span class="status-pill status-open"><span class="dot pulse"></span> Open · year-round</span>
+            <span class="text-[12px] font-semibold tracking-[0.14em] uppercase text-stone">The flagship</span>
+          </div>
+
+          <h3 class="font-display font-semibold text-ink text-[26px] sm:text-[30px] tracking-[-0.015em] leading-tight">Downtown Sandpoint</h3>
+          <p class="mt-2 text-ink/70 text-[14.5px] leading-[1.6]">Right next to Joel's. Apparel floor, bike service bench, bootfitting bench, the works.</p>
+
+          <div class="mt-6 grid sm:grid-cols-2 gap-5">
+            <div>
+              <p class="text-[11.5px] font-semibold tracking-[0.16em] uppercase text-stone mb-1.5">Address</p>
+              <address class="not-italic text-ink/85 text-[15px] leading-[1.65]">
+                213 Church Street<br>Sandpoint, Idaho 83864
+              </address>
+            </div>
+            <div>
+              <p class="text-[11.5px] font-semibold tracking-[0.16em] uppercase text-stone mb-1.5">Phone</p>
+              <a href="tel:+12082635157" class="text-ink font-medium hover:text-ember transition-colors text-[15px] leading-[1.5]">208-263-5157</a>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-5 border-t border-mist">
+            <p class="text-[11.5px] font-semibold tracking-[0.16em] uppercase text-stone mb-2.5">Hours</p>
+            <ul class="text-[14.5px] text-ink/80 space-y-1.5">
+              <li class="flex items-baseline justify-between gap-3"><span>Monday – Saturday</span><span class="font-medium text-ink">10:00 am – 5:00 pm</span></li>
+              <li class="flex items-baseline justify-between gap-3"><span>Sunday</span><span class="font-medium text-ink">10:00 am – 4:00 pm</span></li>
+            </ul>
+          </div>
+
+          <div class="mt-auto pt-6 flex flex-wrap gap-2.5">
+            <a href="tel:+12082635157" class="btn btn-ember !py-2.5 !px-5 !text-[13px]">Call to chat</a>
+            <a href="https://maps.app.goo.gl/QtYCZWyLTbPW2X2t6" target="_blank" rel="noopener" class="btn btn-outline-ink !py-2.5 !px-5 !text-[13px]">
+              <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.2-7-12a7 7 0 1 1 14 0c0 4.8-7 12-7 12Z"/><circle cx="12" cy="9.5" r="2.6"/></svg>
+              Directions
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Schweitzer Village -->
+      <article class="rounded-2xl bg-charcoal text-cream shadow-float overflow-hidden flex flex-col grain relative" data-reveal data-delay="2">
+        <div class="aspect-[5/3] bg-charcoal overflow-hidden border-b border-cream/10 relative z-[2]">
+          <iframe
+            src="https://www.google.com/maps?q=166+Village+Lane,+Sandpoint,+ID+83864&z=15&output=embed"
+            class="w-full h-full block"
+            style="border:0; filter: grayscale(.15) saturate(.85);"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Map of Alpine Shop at Schweitzer Village"
+            aria-label="Google Map showing Alpine Shop at 166 Village Lane, Schweitzer Mountain, Idaho"></iframe>
+        </div>
+
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-charcoal/55 to-charcoal pointer-events-none z-[1] hidden"></div>
+
+        <div class="relative z-[2] p-7 sm:p-8 flex-1 flex flex-col">
+          <div class="flex items-center justify-between gap-3 flex-wrap mb-4">
+            <span class="status-pill status-pill-dark"><span class="dot"></span> Closed for the season</span>
+            <span class="text-[12px] font-semibold tracking-[0.14em] uppercase text-cream/55">On the mountain</span>
+          </div>
+
+          <h3 class="font-display font-semibold text-cream text-[26px] sm:text-[30px] tracking-[-0.015em] leading-tight">Schweitzer Village</h3>
+          <p class="mt-2 text-cream/75 text-[14.5px] leading-[1.6]">Right at the resort. Demo skis, full rentals, bootfitting, in-season tunes.</p>
+
+          <div class="mt-6 grid sm:grid-cols-2 gap-5">
+            <div>
+              <p class="text-[11.5px] font-semibold tracking-[0.16em] uppercase text-cream/55 mb-1.5">Address</p>
+              <address class="not-italic text-cream/85 text-[15px] leading-[1.65]">
+                166 Village Lane<br>Sandpoint, Idaho 83864
+              </address>
+            </div>
+            <div>
+              <p class="text-[11.5px] font-semibold tracking-[0.16em] uppercase text-cream/55 mb-1.5">Phone (winter)</p>
+              <a href="tel:+12082551660" class="text-cream font-medium hover:text-ember transition-colors text-[15px] leading-[1.5]">208-255-1660</a>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-5 border-t border-cream/12">
+            <p class="text-[11.5px] font-semibold tracking-[0.16em] uppercase text-cream/55 mb-2.5">Season</p>
+            <ul class="text-[14.5px] text-cream/80 space-y-1.5">
+              <li class="flex items-baseline justify-between gap-3"><span>Current status</span><span class="font-medium text-cream">Closed for summer</span></li>
+              <li class="flex items-baseline justify-between gap-3"><span>Opens</span><span class="font-medium text-cream">With the lifts, winter</span></li>
+              <li class="flex items-baseline justify-between gap-3"><span>Off-season inquiries</span><span class="font-medium text-cream">Call downtown</span></li>
+            </ul>
+          </div>
+
+          <div class="mt-auto pt-6 flex flex-wrap gap-2.5">
+            <a href="tel:+12082635157" class="btn btn-outline-cream !py-2.5 !px-5 !text-[13px]">Call downtown</a>
+            <a href="https://maps.app.goo.gl/ourHRRa39GwSVQx26" target="_blank" rel="noopener" class="btn btn-outline-cream !py-2.5 !px-5 !text-[13px]">
+              <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.2-7-12a7 7 0 1 1 14 0c0 4.8-7 12-7 12Z"/><circle cx="12" cy="9.5" r="2.6"/></svg>
+              Directions
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT FORM ===== -->
+<section id="send-note" class="anchor bg-forest text-cream py-20 sm:py-28 grain">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-14">
+
+      <!-- Left: form -->
+      <div class="lg:col-span-7" data-reveal>
+        <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-cream/55 mb-3 flex items-center gap-3">
+          <span class="w-1.5 h-1.5 rounded-full bg-ember"></span> Send a note
+        </p>
+        <h2 class="font-display font-semibold text-cream tracking-[-0.025em] leading-[1.08] text-[30px] sm:text-[42px] lg:text-[48px]">Tell us what you're after.</h2>
+        <p class="mt-4 text-cream/80 text-[16px] leading-[1.7] max-w-[58ch]">For quick stuff, the phone is always faster. For everything else — boot questions, service quotes, bike rentals for a group — drop a note and we'll get back to you the same day we read it.</p>
+
+        <div class="mt-9 rounded-2xl bg-cream text-ink p-6 sm:p-8 shadow-float relative">
+          <!-- Form -->
+          <form id="contactForm" class="space-y-5" novalidate>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="cf-name" class="field-label">Your name</label>
+                <input type="text" id="cf-name" name="name" required autocomplete="name" class="field-input" placeholder="First &amp; last" />
+              </div>
+              <div>
+                <label for="cf-email" class="field-label">Email</label>
+                <input type="email" id="cf-email" name="email" required autocomplete="email" class="field-input" placeholder="you@example.com" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="cf-phone" class="field-label">Phone <span class="text-stone normal-case tracking-normal font-normal">(optional)</span></label>
+                <input type="tel" id="cf-phone" name="phone" autocomplete="tel" class="field-input" placeholder="(208) 000-0000" />
+              </div>
+              <div>
+                <label for="cf-topic" class="field-label">What about?</label>
+                <select id="cf-topic" name="topic" class="field-select">
+                  <option>General question</option>
+                  <option>Bootfitting</option>
+                  <option>Ski tune or repair</option>
+                  <option>Bike service</option>
+                  <option>Bike rental (Status 2)</option>
+                  <option>Apparel / sizing</option>
+                  <option>Watersports</option>
+                  <option>Group / event inquiry</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="cf-message" class="field-label">Your note</label>
+              <textarea id="cf-message" name="message" required class="field-textarea" placeholder="What's on your mind? Trip dates, sizes, the bike that's been clunking — whatever's useful."></textarea>
+            </div>
+
+            <fieldset>
+              <legend class="field-label mb-3">How should we get back to you?</legend>
+              <div class="flex flex-wrap gap-2.5">
+                <label class="radio-pill">
+                  <input type="radio" name="contact-pref" value="phone" checked />
+                  <span class="rb-dot"></span>
+                  <span>Phone call</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="contact-pref" value="email" />
+                  <span class="rb-dot"></span>
+                  <span>Email</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="contact-pref" value="text" />
+                  <span class="rb-dot"></span>
+                  <span>Text</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="pt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-mist mt-7">
+              <p class="text-[12.5px] text-stone leading-[1.6] max-w-[42ch]">By sending, you're trusting a couple humans to read it and get back to you — not a chatbot.</p>
+              <button type="submit" class="btn btn-ember">
+                Send the note
+                <svg viewBox="0 0 20 20" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+          </form>
+
+          <!-- Success state (hidden by default) -->
+          <div id="contactSuccess" class="hidden text-center py-6 sm:py-10">
+            <div class="mx-auto w-14 h-14 rounded-full bg-forest/10 text-forest flex items-center justify-center">
+              <svg viewBox="0 0 24 24" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>
+            </div>
+            <h3 class="mt-5 font-display font-semibold text-ink text-[24px] sm:text-[28px] tracking-[-0.015em]">Thanks — we'll be in touch.</h3>
+            <p class="mt-3 text-ink/75 text-[15.5px] leading-[1.65] max-w-[42ch] mx-auto">A real person reads these. If you need a quicker answer, the shop phone is the fastest way through.</p>
+            <a href="tel:+12082635157" class="mt-6 inline-flex btn btn-outline-ink !py-2.5 !px-5 !text-[13px]">Or call · 208-263-5157</a>
+            <p class="mt-6 text-[12px] text-stone italic">Preview note: this form doesn't actually send anywhere — it's a demonstration.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: "Or just call us" aside -->
+      <aside class="lg:col-span-5 lg:pl-4" data-reveal data-delay="2">
+        <div class="rounded-2xl bg-charcoal/40 border border-cream/15 backdrop-blur-sm p-7 sm:p-8">
+          <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-cream/55 mb-4">Easier on the phone</p>
+          <h3 class="font-display font-semibold text-cream tracking-[-0.015em] leading-[1.12] text-[24px] sm:text-[28px]">For most things, just give us a ring.</h3>
+          <p class="mt-4 text-cream/80 text-[15.5px] leading-[1.7]">Bootfitting appointments, service drop-offs, rental holds, sizing chats — all of it lives better on the phone. We pick up between turns of the wrench.</p>
+
+          <a href="tel:+12082635157" class="mt-6 inline-flex btn btn-ember !w-full !justify-center">208-263-5157</a>
+          <p class="mt-3 text-[12.5px] text-cream/55 text-center">Downtown · Mon–Sat 10–5 · Sun 10–4</p>
+
+          <hr class="my-7 border-cream/12" />
+
+          <p class="text-[12px] font-semibold tracking-[0.16em] uppercase text-cream/55 mb-4">Also good</p>
+          <ul class="space-y-3.5 text-[14.5px]">
+            <li class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-cream/8 border border-cream/15 flex items-center justify-center text-cream/85 shrink-0">
+                <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5H17V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.6V13h2.7v8h3.2z"/></svg>
+              </span>
+              <a href="https://www.facebook.com/AlpineShopSandpoint" target="_blank" rel="noopener" class="text-cream/85 hover:text-cream transition-colors">Facebook · @AlpineShopSandpoint</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-cream/8 border border-cream/15 flex items-center justify-center text-cream/85 shrink-0">
+                <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
+              </span>
+              <a href="https://www.instagram.com/alpineshopsp/" target="_blank" rel="noopener" class="text-cream/85 hover:text-cream transition-colors">Instagram · @alpineshopsp</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-cream/8 border border-cream/15 flex items-center justify-center text-cream/85 shrink-0">
+                <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.2-7-12a7 7 0 1 1 14 0c0 4.8-7 12-7 12Z"/><circle cx="12" cy="9.5" r="2.6"/></svg>
+              </span>
+              <a href="https://maps.app.goo.gl/QtYCZWyLTbPW2X2t6" target="_blank" rel="noopener" class="text-cream/85 hover:text-cream transition-colors">Walk-ins always welcome</a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== A FEW QUICK ANSWERS ===== -->
+<section class="bg-cream py-20 sm:py-24">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+
+    <div class="max-w-[640px] mb-12 sm:mb-14" data-reveal>
+      <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-stone mb-3">A few quick answers</p>
+      <h2 class="font-display font-semibold text-ink tracking-[-0.025em] leading-[1.1] text-[28px] sm:text-[38px] lg:text-[42px]">Stuff folks usually ask first.</h2>
+      <p class="mt-4 text-ink/75 text-[16px] leading-[1.7] max-w-[58ch]">If your question's not here, the phone's the fastest path — but here are the ones we hear most.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 sm:gap-7">
+
+      <article class="rounded-2xl bg-cream border border-mist shadow-soft p-7" data-reveal data-delay="1">
+        <p class="text-[12px] font-semibold tracking-[0.14em] uppercase text-ember mb-2">Bootfitting</p>
+        <h3 class="font-display font-semibold text-ink text-[20px] sm:text-[22px] tracking-[-0.01em] leading-snug">Do I need an appointment?</h3>
+        <p class="mt-2.5 text-ink/75 text-[15px] leading-[1.7]">It's not required, but it helps. Especially in November–March, the bench fills up. Call ahead and we'll set aside the time so you're not waiting in your socks.</p>
+      </article>
+
+      <article class="rounded-2xl bg-cream border border-mist shadow-soft p-7" data-reveal data-delay="1">
+        <p class="text-[12px] font-semibold tracking-[0.14em] uppercase text-ember mb-2">Schweitzer Village</p>
+        <h3 class="font-display font-semibold text-ink text-[20px] sm:text-[22px] tracking-[-0.01em] leading-snug">When does the mountain shop open?</h3>
+        <p class="mt-2.5 text-ink/75 text-[15px] leading-[1.7]">When the lifts spin. Schweitzer's opening day usually lands in late November or early December — we open the doors that morning and run through closing day in spring.</p>
+      </article>
+
+      <article class="rounded-2xl bg-cream border border-mist shadow-soft p-7" data-reveal data-delay="2">
+        <p class="text-[12px] font-semibold tracking-[0.14em] uppercase text-ember mb-2">Bike service</p>
+        <h3 class="font-display font-semibold text-ink text-[20px] sm:text-[22px] tracking-[-0.01em] leading-snug">Can I just drop a bike off?</h3>
+        <p class="mt-2.5 text-ink/75 text-[15px] leading-[1.7]">Yes — we'd rather see the bike than guess from a description. We write up real scope on the spot and call before changing anything. Summer Fridays fill up fast though, so a quick call ahead doesn't hurt.</p>
+      </article>
+
+      <article class="rounded-2xl bg-cream border border-mist shadow-soft p-7" data-reveal data-delay="2">
+        <p class="text-[12px] font-semibold tracking-[0.14em] uppercase text-ember mb-2">Online orders</p>
+        <h3 class="font-display font-semibold text-ink text-[20px] sm:text-[22px] tracking-[-0.01em] leading-snug">Do you ship?</h3>
+        <p class="mt-2.5 text-ink/75 text-[15px] leading-[1.7]">We can — but if you're anywhere near Sandpoint, the fitting room beats a return label every time. Pickup is free and same-day; local delivery is a short hop.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CLOSING CTA ===== -->
+<section class="relative bg-charcoal text-cream overflow-hidden grain border-t border-cream/5">
+  <img src="brand_assets/photos/lifestyle-4.jpg" alt="" aria-hidden="true" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-[0.18]" />
+  <div class="absolute inset-0 bg-gradient-to-b from-charcoal via-charcoal/85 to-charcoal"></div>
+  <div class="absolute inset-0" style="background:radial-gradient(85% 90% at 82% 8%, rgba(184,71,44,.15), transparent 55%), radial-gradient(80% 85% at 8% 95%, rgba(45,63,46,.42), transparent 60%);"></div>
+
+  <div class="relative z-[2] max-w-5xl mx-auto px-5 sm:px-8 py-24 sm:py-32 text-center">
+    <p class="text-[12px] font-semibold tracking-[0.18em] uppercase text-cream/55 mb-7" data-reveal>See you soon</p>
+    <h2 class="font-display font-semibold text-cream tracking-[-0.025em] leading-[1.1] text-[32px] sm:text-[46px] lg:text-[54px] max-w-[22ch] mx-auto" data-reveal data-delay="1">
+      Drop in, dial in, head out.
+    </h2>
+    <p class="mt-7 text-cream/85 text-[17px] sm:text-[19px] leading-[1.7] max-w-[58ch] mx-auto" data-reveal data-delay="2">
+      We'd love to meet you. Bring your skis, your bike, your boots, your questions — or just walk through and take a look around.
+    </p>
+    <div class="mt-10 flex flex-col sm:flex-row gap-3.5 justify-center" data-reveal data-delay="3">
+      <a href="tel:+12082635157" class="btn btn-ember justify-center">Call · 208-263-5157</a>
+      <a href="https://maps.app.goo.gl/QtYCZWyLTbPW2X2t6" target="_blank" rel="noopener" class="btn btn-outline-cream justify-center">Directions</a>
+    </div>
+    <p class="mt-10 font-display italic text-cream/75 text-[20px]" data-reveal data-delay="3">Now get outside &amp; explore.</p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-ink text-cream/75">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-16 sm:pt-20 pb-10">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
+      <div class="lg:col-span-4">
+        <div class="flex items-center gap-2.5 mb-4">
+          <svg viewBox="0 0 28 28" class="w-7 h-7 text-cream" fill="none" aria-hidden="true">
+            <path d="M14 3 L25 24 L3 24 Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9.4 24 L14 14.5 L18.6 24 Z" fill="currentColor"/>
+          </svg>
+          <span class="font-display font-semibold text-cream text-lg tracking-[-0.01em]">Alpine Shop</span>
+        </div>
+        <p class="text-cream/65 text-[15px] leading-[1.7] max-w-[34ch]">Family-owned outdoor outfitter in Sandpoint, Idaho. Snow sports, watersports, bikes, apparel, and expert service since 1966.</p>
+        <p class="mt-5 font-display italic text-cream text-[19px]">Now get outside &amp; explore.</p>
+        <div class="mt-6 flex items-center gap-3">
+          <a href="https://www.facebook.com/AlpineShopSandpoint" target="_blank" rel="noopener" aria-label="Alpine Shop on Facebook" class="w-10 h-10 rounded-full border border-cream/20 flex items-center justify-center text-cream/70 hover:text-cream hover:border-cream/50 transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5H17V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.6V13h2.7v8h3.2z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/alpineshopsp/" target="_blank" rel="noopener" aria-label="Alpine Shop on Instagram" class="w-10 h-10 rounded-full border border-cream/20 flex items-center justify-center text-cream/70 hover:text-cream hover:border-cream/50 transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2">
+        <p class="text-[12px] font-semibold tracking-[0.16em] uppercase text-cream/45 mb-4">Explore</p>
+        <ul class="space-y-2.5 text-[15px]">
+          <li><a href="index.html" class="hover:text-cream transition-colors">Home</a></li>
+          <li><a href="shop.html" class="hover:text-cream transition-colors">Shop</a></li>
+          <li><a href="services.html" class="hover:text-cream transition-colors">Services</a></li>
+          <li><a href="rentals.html" class="hover:text-cream transition-colors">Rentals</a></li>
+          <li><a href="about.html" class="hover:text-cream transition-colors">About</a></li>
+          <li><a href="contact.html" class="text-cream/90 hover:text-cream transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3">
+        <p class="text-[12px] font-semibold tracking-[0.16em] uppercase text-cream/45 mb-4">Downtown Sandpoint</p>
+        <address class="not-italic text-[15px] leading-[1.7] text-cream/65">
+          213 Church Street<br>Sandpoint, Idaho 83864<br>
+          <a href="tel:+12082635157" class="text-cream/85 hover:text-cream transition-colors">208-263-5157</a><br>
+          <span class="text-cream/55">Mon–Sat 10am–5pm · Sun 10am–4pm</span><br>
+          <a href="https://maps.app.goo.gl/QtYCZWyLTbPW2X2t6" target="_blank" rel="noopener" class="inline-block mt-2 text-cream/85 hover:text-cream underline underline-offset-2 transition-colors">Directions →</a>
+        </address>
+      </div>
+
+      <div class="lg:col-span-3">
+        <p class="text-[12px] font-semibold tracking-[0.16em] uppercase text-cream/45 mb-4">Schweitzer Village</p>
+        <address class="not-italic text-[15px] leading-[1.7] text-cream/65">
+          166 Village Lane<br>Sandpoint, Idaho 83864<br>
+          <a href="tel:+12082551660" class="text-cream/85 hover:text-cream transition-colors">208-255-1660</a><br>
+          <span class="text-cream/55">Closed for summer — opens winter season</span><br>
+          <a href="https://maps.app.goo.gl/ourHRRa39GwSVQx26" target="_blank" rel="noopener" class="inline-block mt-2 text-cream/85 hover:text-cream underline underline-offset-2 transition-colors">Directions →</a>
+        </address>
+      </div>
+    </div>
+
+    <div class="mt-14 pt-7 border-t border-cream/12 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-[13px] text-cream/45">
+      <p>© 2026 Alpine Shop. All rights reserved.</p>
+      <p class="sm:text-right max-w-[60ch]"><span class="text-cream/65 font-medium">Unofficial Preview</span> — Built by Matt Perin as a demonstration. Not affiliated with or endorsed by Alpine Shop.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var nav = document.getElementById('nav');
+    function onScroll() {
+      if (window.scrollY > 36) nav.classList.add('nav--solid');
+      else nav.classList.remove('nav--solid');
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+
+  (function () {
+    var btn = document.getElementById('menuBtn');
+    var menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', function () {
+      var open = menu.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    menu.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); });
+    });
+  })();
+
+  // Scroll reveals
+  (function () {
+    var els = document.querySelectorAll('[data-reveal]');
+    if (navigator.webdriver || !('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('is-visible'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function (e) { io.observe(e); });
+  })();
+
+  // Today's hours label
+  (function () {
+    var el = document.getElementById('todayHours');
+    if (!el) return;
+    var day = new Date().getDay(); // 0 Sun ... 6 Sat
+    if (day === 0) el.textContent = '10am – 4pm';
+    else el.textContent = '10am – 5pm';
+  })();
+
+  // Contact form — preview only, no real send
+  (function () {
+    var form = document.getElementById('contactForm');
+    var success = document.getElementById('contactSuccess');
+    if (!form || !success) return;
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      // Light validation
+      var name = form.querySelector('#cf-name');
+      var email = form.querySelector('#cf-email');
+      var message = form.querySelector('#cf-message');
+      var bad = [];
+      [name, email, message].forEach(function (f) {
+        if (!f.value.trim()) { bad.push(f); f.style.borderColor = '#B8472C'; f.style.boxShadow = '0 0 0 4px rgba(184,71,44,.12)'; }
+        else { f.style.borderColor = ''; f.style.boxShadow = ''; }
+      });
+      if (bad.length) { bad[0].focus(); return; }
+      form.classList.add('hidden');
+      success.classList.remove('hidden');
+      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  })();
+</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 ## Project context
 
-This is the **Alpine Shop preview website** — an unofficial portfolio piece built by Michael Perin after a job conversation with the Alpine Shop General Manager. Goal: blow them away with care, craft, and strategic thinking.
+This is the **Alpine Shop preview website** — an unofficial portfolio piece built by Matt Perin after a job conversation with the Alpine Shop General Manager. Goal: blow them away with care, craft, and strategic thinking.
 
 **Before doing anything else, read these files in `brand_assets/`:**
 1. `brand_context.md` — Who Alpine Shop is, their positioning ("we're not another EVO"), voice, content, every real detail
@@ -25,7 +25,7 @@ Build pages **one at a time**. Home first, full screenshot/compare loop, then I 
 
 ## Must appear on every page
 
-- **Disclaimer banner or footer**: *"Unofficial Preview — Built by Michael Perin as a demonstration. Not affiliated with or endorsed by Alpine Shop."*
+- **Disclaimer banner or footer**: *"Unofficial Preview — Built by Matt Perin as a demonstration. Not affiliated with or endorsed by Alpine Shop."*
 - **Navigation** linking all 6 pages
 - **Footer** with both location addresses, phones, hours, social links, tagline ("Now get outside & explore!"), © 2026 Alpine Shop disclaimer
 
